@@ -133,6 +133,7 @@ our own Neo4j graph. New nodes get embeddings and attack-path numbers, and the w
 | `tests/test_update.py` | **new** test: an NVD record is read into the right scores and CWE links |
 
 ```bash
+docker compose up -d
 docker compose up --build -d          # everything, including the updater
 docker compose logs -f updater        # watch it download and add data
 docker compose run --rm updater python /scripts/update_data.py   # one update right now
